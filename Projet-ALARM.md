@@ -5,10 +5,11 @@ ALARM utilise des LEDs Neopixels comme indicateur.
 Plus d'informations: https://docs.micropython.org/en/latest/esp8266/tutorial/neopixel.html
 
 Les indications suivantes sont utilisées:
-* rouge fixe: non connecté au wifi
-* rouge clignotant: défaut de configuration (LEDs vs. identifiants configurés)
-* vert: test d'initialisation de la LED
-* blanc: indicateur de position de l'identifiant cherché
+* non connecté au wifi: rouge fixe
+* défaut de configuration (LEDs vs. identifiants configurés): rouge clignotant
+* test d'initialisation de la LED: vert
+* indicateur de position de l'identifiant cherché: blanc
+* en attente de scan: éteint
 
 # Installation des librairies pour micro-python avec upip
 
