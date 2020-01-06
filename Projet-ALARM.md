@@ -51,7 +51,7 @@ Résultat attendu:
 * allumage de la LED en vert (wifi connecté)
 * allumage de la LED en rouge (perte du wifi)
 
-## Fichier de configuration non initialisée
+## Fichier de configuration non initialisé
 
 Procédure:
 * Vider le fichier de configuration de l'ESP32
